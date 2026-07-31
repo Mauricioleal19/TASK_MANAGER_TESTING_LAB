@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1785533738524" clover="3.2.0">
+  <project timestamp="1785533738525" name="All files">
+    <metrics statements="73" coveredstatements="73" conditionals="39" coveredconditionals="37" methods="36" coveredmethods="35" elements="148" coveredelements="145" complexity="0" loc="73" ncloc="73" packages="7" files="14" classes="14"/>
+    <package name="src">
+      <metrics statements="0" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="0" coveredmethods="0"/>
+      <file name="types.ts" path="C:\Especializacion\Pruebas-y-Calidad-de-Software-Móvil-con-React-Native\Bajar-version\task-manager-testing-lab\src\types.ts">
+        <metrics statements="0" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="0" coveredmethods="0"/>
+      </file>
+    </package>
+    <package name="src.components">
+      <metrics statements="19" coveredstatements="19" conditionals="17" coveredconditionals="16" methods="11" coveredmethods="10"/>
+      <file name="ConfirmDeleteDialog.tsx" path="C:\Especializacion\Pruebas-y-Calidad-de-Software-Móvil-con-React-Native\Bajar-version\task-manager-testing-lab\src\components\ConfirmDeleteDialog.tsx">
+        <metrics statements="1" coveredstatements="1" conditionals="2" coveredconditionals="1" methods="1" coveredmethods="1"/>
+        <line num="17" count="6" type="stmt"/>
+      </file>
+      <file name="StatusBadge.tsx" path="C:\Especializacion\Pruebas-y-Calidad-de-Software-Móvil-con-React-Native\Bajar-version\task-manager-testing-lab\src\components\StatusBadge.tsx">
+        <metrics statements="3" coveredstatements="3" conditionals="4" coveredconditionals="4" methods="1" coveredmethods="1"/>
+        <line num="5" count="2" type="cond" truecount="2" falsecount="0"/>
+        <line num="6" count="2" type="cond" truecount="2" falsecount="0"/>
+        <line num="8" count="2" type="stmt"/>
+      </file>
+      <file name="TaskCard.tsx" path="C:\Especializacion\Pruebas-y-Calidad-de-Software-Móvil-con-React-Native\Bajar-version\task-manager-testing-lab\src\components\TaskCard.tsx">
+        <metrics statements="5" coveredstatements="5" conditionals="4" coveredconditionals="4" methods="3" coveredmethods="3"/>
+        <line num="11" count="12" type="stmt"/>
+        <line num="13" count="12" type="stmt"/>
+        <line num="14" count="2" type="stmt"/>
+        <line num="19" count="2" type="stmt"/>
+        <line num="24" count="12" type="stmt"/>
+      </file>
+      <file name="TaskForm.tsx" path="C:\Especializacion\Pruebas-y-Calidad-de-Software-Móvil-con-React-Native\Bajar-version\task-manager-testing-lab\src\components\TaskForm.tsx">
+        <metrics statements="5" coveredstatements="5" conditionals="2" coveredconditionals="2" methods="2" coveredmethods="2"/>
+        <line num="9" count="13" type="stmt"/>
+        <line num="11" count="13" type="stmt"/>
+        <line num="12" count="4" type="cond" truecount="2" falsecount="0"/>
+        <line num="13" count="3" type="stmt"/>
+        <line num="16" count="13" type="stmt"/>
+      </file>
+      <file name="TaskList.tsx" path="C:\Especializacion\Pruebas-y-Calidad-de-Software-Móvil-con-React-Native\Bajar-version\task-manager-testing-lab\src\components\TaskList.tsx">
+        <metrics statements="5" coveredstatements="5" conditionals="5" coveredconditionals="5" methods="4" coveredmethods="3"/>
+        <line num="12" count="8" type="cond" truecount="2" falsecount="0"/>
+        <line num="13" count="4" type="stmt"/>
+        <line num="16" count="4" type="stmt"/>
+        <line num="23" count="9" type="stmt"/>
+        <line num="24" count="5" type="stmt"/>
+      </file>
+    </package>
+    <package name="src.hooks">
+      <metrics statements="30" coveredstatements="30" conditionals="4" coveredconditionals="4" methods="18" coveredmethods="18"/>
+      <file name="useCounter.ts" path="C:\Especializacion\Pruebas-y-Calidad-de-Software-Móvil-con-React-Native\Bajar-version\task-manager-testing-lab\src\hooks\useCounter.ts">
+        <metrics statements="5" coveredstatements="5" conditionals="1" coveredconditionals="1" methods="6" coveredmethods="6"/>
+        <line num="4" count="9" type="stmt"/>
+        <line num="6" count="9" type="stmt"/>
+        <line num="7" count="9" type="stmt"/>
+        <line num="8" count="9" type="stmt"/>
+        <line num="10" count="9" type="stmt"/>
+      </file>
+      <file name="useCreateTask.ts" path="C:\Especializacion\Pruebas-y-Calidad-de-Software-Móvil-con-React-Native\Bajar-version\task-manager-testing-lab\src\hooks\useCreateTask.ts">
+        <metrics statements="12" coveredstatements="12" conditionals="0" coveredconditionals="0" methods="6" coveredmethods="6"/>
+        <line num="6" count="15" type="stmt"/>
+        <line num="7" count="15" type="stmt"/>
+        <line num="9" count="15" type="stmt"/>
+        <line num="10" count="5" type="stmt"/>
+        <line num="11" count="5" type="stmt"/>
+        <line num="12" count="5" type="stmt"/>
+        <line num="13" count="4" type="stmt"/>
+        <line num="14" count="4" type="stmt"/>
+        <line num="16" count="1" type="stmt"/>
+        <line num="20" count="15" type="stmt"/>
+        <line num="21" count="2" type="stmt"/>
+        <line num="24" count="15" type="stmt"/>
+      </file>
+      <file name="useTaskList.ts" path="C:\Especializacion\Pruebas-y-Calidad-de-Software-Móvil-con-React-Native\Bajar-version\task-manager-testing-lab\src\hooks\useTaskList.ts">
+        <metrics statements="13" coveredstatements="13" conditionals="3" coveredconditionals="3" methods="6" coveredmethods="6"/>
+        <line num="5" count="10" type="stmt"/>
+        <line num="6" count="10" type="stmt"/>
+        <line num="8" count="10" type="stmt"/>
+        <line num="9" count="4" type="cond" truecount="2" falsecount="0"/>
+        <line num="10" count="2" type="stmt"/>
+        <line num="11" count="2" type="stmt"/>
+        <line num="13" count="2" type="stmt"/>
+        <line num="14" count="2" type="stmt"/>
+        <line num="19" count="2" type="stmt"/>
+        <line num="22" count="10" type="stmt"/>
+        <line num="23" count="2" type="stmt"/>
+        <line num="26" count="10" type="stmt"/>
+        <line num="28" count="10" type="stmt"/>
+      </file>
+    </package>
+    <package name="src.schemas">
+      <metrics statements="2" coveredstatements="2" conditionals="0" coveredconditionals="0" methods="0" coveredmethods="0"/>
+      <file name="taskSchema.ts" path="C:\Especializacion\Pruebas-y-Calidad-de-Software-Móvil-con-React-Native\Bajar-version\task-manager-testing-lab\src\schemas\taskSchema.ts">
+        <metrics statements="2" coveredstatements="2" conditionals="0" coveredconditionals="0" methods="0" coveredmethods="0"/>
+        <line num="3" count="1" type="stmt"/>
+        <line num="10" count="1" type="stmt"/>
+      </file>
+    </package>
+    <package name="src.screens">
+      <metrics statements="5" coveredstatements="5" conditionals="4" coveredconditionals="3" methods="2" coveredmethods="2"/>
+      <file name="CreateTaskScreen.tsx" path="C:\Especializacion\Pruebas-y-Calidad-de-Software-Móvil-con-React-Native\Bajar-version\task-manager-testing-lab\src\screens\CreateTaskScreen.tsx">
+        <metrics statements="5" coveredstatements="5" conditionals="4" coveredconditionals="3" methods="2" coveredmethods="2"/>
+        <line num="9" count="5" type="stmt"/>
+        <line num="10" count="5" type="stmt"/>
+        <line num="12" count="5" type="stmt"/>
+        <line num="13" count="2" type="stmt"/>
+        <line num="16" count="5" type="stmt"/>
+      </file>
+    </package>
+    <package name="src.services">
+      <metrics statements="5" coveredstatements="5" conditionals="2" coveredconditionals="2" methods="2" coveredmethods="2"/>
+      <file name="taskService.ts" path="C:\Especializacion\Pruebas-y-Calidad-de-Software-Móvil-con-React-Native\Bajar-version\task-manager-testing-lab\src\services\taskService.ts">
+        <metrics statements="5" coveredstatements="5" conditionals="2" coveredconditionals="2" methods="2" coveredmethods="2"/>
+        <line num="3" count="2" type="stmt"/>
+        <line num="6" count="2" type="stmt"/>
+        <line num="7" count="2" type="cond" truecount="2" falsecount="0"/>
+        <line num="8" count="1" type="stmt"/>
+        <line num="14" count="4" type="stmt"/>
+      </file>
+    </package>
+    <package name="src.utils">
+      <metrics statements="12" coveredstatements="12" conditionals="12" coveredconditionals="12" methods="3" coveredmethods="3"/>
+      <file name="filterTasks.ts" path="C:\Especializacion\Pruebas-y-Calidad-de-Software-Móvil-con-React-Native\Bajar-version\task-manager-testing-lab\src\utils\filterTasks.ts">
+        <metrics statements="5" coveredstatements="5" conditionals="4" coveredconditionals="4" methods="2" coveredmethods="2"/>
+        <line num="5" count="1" type="stmt"/>
+        <line num="8" count="6" type="cond" truecount="2" falsecount="0"/>
+        <line num="9" count="1" type="stmt"/>
+        <line num="11" count="5" type="cond" truecount="2" falsecount="0"/>
+        <line num="12" count="12" type="stmt"/>
+      </file>
+      <file name="validateTask.ts" path="C:\Especializacion\Pruebas-y-Calidad-de-Software-Móvil-con-React-Native\Bajar-version\task-manager-testing-lab\src\utils\validateTask.ts">
+        <metrics statements="7" coveredstatements="7" conditionals="8" coveredconditionals="8" methods="1" coveredmethods="1"/>
+        <line num="2" count="9" type="cond" truecount="4" falsecount="0"/>
+        <line num="3" count="2" type="stmt"/>
+        <line num="5" count="7" type="cond" truecount="2" falsecount="0"/>
+        <line num="6" count="2" type="stmt"/>
+        <line num="8" count="5" type="cond" truecount="2" falsecount="0"/>
+        <line num="9" count="1" type="stmt"/>
+        <line num="11" count="4" type="stmt"/>
+      </file>
+    </package>
+  </project>
+</coverage>
